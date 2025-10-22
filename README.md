@@ -1,2 +1,1 @@
-# Sample
 Job  Application tracker 
